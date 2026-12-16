@@ -73,3 +73,7 @@ The validator checks frontmatter, naming, reference integrity, body limits and c
 ## Contributing
 
 Use evidence and reproducible examples. Distinguish primary measurements from vendor estimates; include dates and source URLs for mutable claims. Keep provider-neutral instructions in the core and detailed methods in focused references. Do not commit private customer data or credentials. Validate changes locally before contributing.
+
+## License
+
+[MIT](LICENSE). Use, adapt, and distribute this skill in personal or commercial projects while retaining the copyright and license notice. Linked third-party resources remain subject to their respective rights.
